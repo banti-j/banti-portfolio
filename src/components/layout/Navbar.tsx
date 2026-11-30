@@ -96,7 +96,10 @@ export default function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarPro
             className="flex items-center gap-2 group"
             aria-label="Banti Joarder — Home"
           >
-            <div className="w-9 h-9 rounded-xl bg-gradient-accent flex items-center justify-center font-bold text-white text-lg font-heading shadow-glow-sm group-hover:shadow-glow-md transition-all duration-300">
+            <div
+              className="w-9 h-9 rounded-lg flex items-center justify-center font-bold text-white text-base font-heading transition-transform duration-200 group-hover:scale-105"
+              style={{ background: 'var(--color-accent)' }}
+            >
               BJ
             </div>
             <span className="font-heading font-semibold text-lg hidden sm:block" style={{ color: 'var(--color-text)' }}>
@@ -155,13 +158,11 @@ export default function Navbar({ theme, onToggleTheme, onOpenResume }: NavbarPro
             <motion.button
               type="button"
               onClick={onOpenResume}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="hidden md:flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 cursor-pointer"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              className="hidden md:flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 cursor-pointer text-white"
               style={{
-                background: 'linear-gradient(135deg, #38BDF8, #8B5CF6)',
-                color: 'white',
-                boxShadow: '0 2px 12px rgba(56,189,248,0.3)',
+                background: 'var(--color-accent)',
               }}
               aria-label="Preview or Download Resume"
             >

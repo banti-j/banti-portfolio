@@ -204,8 +204,8 @@ export default function Contact() {
               <div className="mt-6 flex flex-col gap-2">
                 <a
                   href={`mailto:${profile.contact.email}`}
-                  className="flex items-center justify-center gap-2 py-2.5 rounded-xl text-sm font-medium text-white transition-all duration-200"
-                  style={{ background: 'linear-gradient(135deg, #38BDF8, #8B5CF6)' }}
+                  className="flex items-center justify-center gap-2 py-2.5 rounded-xl text-sm font-semibold text-white transition-all duration-200"
+                  style={{ background: 'var(--color-accent)' }}
                 >
                   <Mail size={15} />
                   Send Direct Email
@@ -236,8 +236,7 @@ export default function Contact() {
                 color: 'var(--color-text-secondary)',
               }}
             >
-              💬 I'm open to discussing AI projects, full-stack development opportunities, Oracle Cloud implementations, 
-              and software development collaborations.
+              Open to discussing AI applications, full-stack engineering roles, Oracle Cloud implementations, and technical collaborations.
             </div>
           </motion.div>
 
@@ -450,10 +449,9 @@ export default function Contact() {
                 style={{
                   background: formStatus === 'success'
                     ? '#10B981'
-                    : 'linear-gradient(135deg, #38BDF8, #8B5CF6)',
+                    : 'var(--color-accent)',
                   opacity: formStatus === 'loading' ? 0.8 : 1,
                   cursor: formStatus === 'loading' || formStatus === 'success' ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 4px 15px rgba(56,189,248,0.3)',
                 }}
                 aria-disabled={formStatus === 'loading' || formStatus === 'success'}
               >

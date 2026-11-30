@@ -142,11 +142,10 @@ export default function Skills() {
               className="px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200"
               style={{
                 background: activeCategory === cat
-                  ? 'linear-gradient(135deg, #38BDF8, #8B5CF6)'
+                  ? 'var(--color-accent)'
                   : 'var(--color-card)',
                 color: activeCategory === cat ? 'white' : 'var(--color-text-secondary)',
-                border: activeCategory === cat ? 'none' : '1px solid var(--color-border)',
-                boxShadow: activeCategory === cat ? '0 4px 15px rgba(56,189,248,0.3)' : 'none',
+                border: activeCategory === cat ? '1px solid var(--color-accent)' : '1px solid var(--color-border)',
               }}
               aria-pressed={activeCategory === cat}
             >

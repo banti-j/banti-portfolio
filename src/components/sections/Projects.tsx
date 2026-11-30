@@ -174,13 +174,13 @@ function ProjectCard({ project, featured = false }: { project: typeof projects[0
       <div className="flex gap-2 pt-1">
         <Link
           to={`/projects/${project.id}`}
-          className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium text-white transition-all duration-200 flex-1 justify-center"
+          className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-white transition-all duration-200 flex-1 justify-center hover:opacity-90"
           style={{
-            background: `linear-gradient(135deg, ${color}, #8B5CF6)`,
+            background: 'var(--color-accent)',
           }}
           aria-label={`View details for ${project.title}`}
         >
-          <span>View Details</span>
+          <span>Case Study</span>
           <ArrowRight size={13} />
         </Link>
         {project.github && (
@@ -259,11 +259,10 @@ export default function Projects() {
               className="px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200"
               style={{
                 background: activeCategory === cat
-                  ? 'linear-gradient(135deg, #38BDF8, #8B5CF6)'
+                  ? 'var(--color-accent)'
                   : 'var(--color-card)',
                 color: activeCategory === cat ? 'white' : 'var(--color-text-secondary)',
-                border: activeCategory === cat ? 'none' : '1px solid var(--color-border)',
-                boxShadow: activeCategory === cat ? '0 4px 15px rgba(56,189,248,0.3)' : 'none',
+                border: activeCategory === cat ? '1px solid var(--color-accent)' : '1px solid var(--color-border)',
               }}
               aria-pressed={activeCategory === cat}
             >

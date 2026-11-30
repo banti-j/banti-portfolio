@@ -264,7 +264,7 @@ export default function GitHubActivity() {
             color: 'var(--color-text-secondary)',
           }}
         >
-          📊 For full contribution history and activity graphs, visit{' '}
+          For full contribution history and activity graphs, visit{' '}
           <a
             href={`https://github.com/${profile.contact.githubUsername}`}
             target="_blank"
