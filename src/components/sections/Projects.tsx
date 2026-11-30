@@ -32,10 +32,10 @@ function TechBadge({ tech }: { tech: string }) {
   );
 }
 
-function ProjectCard({ project, featured = false }: { project: typeof projects[0]; featured?: boolean }) {
+function ProjectCard({ project, featured = false, index = 0 }: { project: typeof projects[0]; featured?: boolean; index?: number }) {
   const categoryColors: Record<string, string> = {
     'AI & Generative AI': '#38BDF8',
-    'Full-Stack': '#8B5CF6',
+    'Full-Stack': '#0EA5E9',
     'Java': '#ED8B00',
     'Web Development': '#10B981',
     'Academic Research': '#F59E0B',
@@ -50,35 +50,42 @@ function ProjectCard({ project, featured = false }: { project: typeof projects[0
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -20 }}
-      whileHover={{ y: -6 }}
-      transition={{ duration: 0.3 }}
-      className={`relative p-5 rounded-2xl flex flex-col gap-4 h-full ${featured ? 'md:col-span-1' : ''}`}
+      whileHover={{ y: -5 }}
+      transition={{ duration: 0.25 }}
+      className={`relative p-6 rounded-2xl flex flex-col gap-4 h-full overflow-hidden ${featured ? 'md:col-span-1' : ''}`}
       style={{
         background: 'var(--color-card)',
         border: '1px solid var(--color-border)',
-        transition: 'all 0.3s ease',
+        transition: 'border-color 0.25s ease, box-shadow 0.25s ease',
       }}
       onMouseEnter={e => {
-        (e.currentTarget as HTMLElement).style.borderColor = `${color}40`;
-        (e.currentTarget as HTMLElement).style.boxShadow = `0 12px 40px ${color}15`;
+        (e.currentTarget as HTMLElement).style.borderColor = `${color}60`;
+        (e.currentTarget as HTMLElement).style.boxShadow = `0 16px 36px rgba(0,0,0,0.22)`;
       }}
       onMouseLeave={e => {
         (e.currentTarget as HTMLElement).style.borderColor = 'var(--color-border)';
         (e.currentTarget as HTMLElement).style.boxShadow = 'none';
       }}
     >
-      {/* Featured badge */}
+      {/* Crisp top accent rule on featured cards */}
+      {featured && (
+        <div
+          className="absolute top-0 left-0 right-0 h-[3px]"
+          style={{ background: color }}
+        />
+      )}
+
+      {/* Featured badge / index */}
       {project.featured && (
         <span
-          className="absolute top-4 right-4 flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium"
+          className="absolute top-5 right-5 flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-medium"
           style={{
-            background: 'linear-gradient(135deg, rgba(56,189,248,0.15), rgba(139,92,246,0.15))',
-            border: '1px solid rgba(56,189,248,0.3)',
-            color: '#38BDF8',
+            background: `${color}15`,
+            border: `1px solid ${color}35`,
+            color,
           }}
         >
-          <Star size={9} className="fill-current" />
-          Featured
+          0{index + 1} · FEATURED
         </span>
       )}
 
@@ -282,8 +289,8 @@ export default function Projects() {
                 </h3>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                {featured.map(project => (
-                  <ProjectCard key={project.id} project={project} featured />
+                {featured.map((project, idx) => (
+                  <ProjectCard key={project.id} project={project} featured index={idx} />
                 ))}
               </div>
             </motion.div>

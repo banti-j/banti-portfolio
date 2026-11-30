@@ -55,7 +55,7 @@ const cardVariants = {
 };
 
 export default function About() {
-  const [imgStage, setImgStage] = useState<'webp' | 'jpeg' | 'fallback'>('webp');
+  const [imgStage, setImgStage] = useState<'webp' | 'png' | 'fallback'>('webp');
   return (
     <section
       id="about"
@@ -93,10 +93,10 @@ export default function About() {
                 >
                   {imgStage !== 'fallback' ? (
                     <img
-                      src={imgStage === 'webp' ? '/images/profile/banti-joarder.webp' : '/images/profile/banti-joarder.jpeg'}
+                      src={imgStage === 'webp' ? '/images/profile/banti-joarder.webp' : '/images/profile/banti-joarder.png'}
                       alt={profile.photo.alt}
                       className="w-full h-full object-cover object-top"
-                      onError={() => setImgStage(prev => (prev === 'webp' ? 'jpeg' : 'fallback'))}
+                      onError={() => setImgStage(prev => (prev === 'webp' ? 'png' : 'fallback'))}
                     />
                   ) : (
                     <span className="font-heading font-bold text-sm text-gradient">BJ</span>
