@@ -144,11 +144,11 @@ export default function Hero({ onOpenResume }: { onOpenResume?: () => void }) {
               <button
                 type="button"
                 onClick={onOpenResume}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-medium border transition-all duration-200 cursor-pointer hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold border transition-all duration-200 cursor-pointer hover:-translate-y-0.5"
                 style={{
                   background: 'var(--color-card)',
-                  borderColor: 'var(--color-border)',
-                  color: 'var(--color-text)',
+                  borderColor: 'var(--color-accent)',
+                  color: 'var(--color-accent)',
                 }}
               >
                 <FileText size={16} />
