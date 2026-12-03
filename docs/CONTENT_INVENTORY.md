@@ -37,6 +37,11 @@ _Source: Resume PDF `Banti_Joarder_Resume_Oracle(nov).pdf` + user-provided input
 | GET – Maintenance | Motherson Electronics Components Pvt Ltd | Sep 2025 – Oct 2025 | Chennai, India |
 | Quality – Final Inspector | Nash Industries Pvt Ltd | Aug 2025 – Sep 2025 | Chennai, India |
 
+### Hackathon (Added in updated resume)
+- **Smart India Hackathon 2023** — Team Leader, Team “Hack and Roll” | Ministry of MSME, PS 1401
+  - Led a 6-member team designing an app to identify crop diseases from photos and suggest expert remedies.
+  - Proposed multilingual support, disease-alert notifications and in-app chat between farmers and experts.
+
 > **Note:** Resume does not list software development employment. These are manufacturing/quality roles. Do NOT misrepresent as software/IT experience.
 
 ### Projects (Resume-verified)

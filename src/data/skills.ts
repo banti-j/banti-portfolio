@@ -87,9 +87,12 @@ export const skills: Skill[] = [
   { name: 'Inventory Mgmt', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'Procurement', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'Order Management', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
+  { name: 'Manufacturing', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'OTBI', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'OIC', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
+  { name: 'Application Composer', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'Redwood UX', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'AI Agent Studio', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
+  { name: 'Autonomous DB', category: 'Oracle Fusion', icon: 'SiOracle', iconLibrary: 'custom', level: 'familiar', color: '#F80000' },
   { name: 'Groovy Scripting', category: 'Oracle Fusion', icon: 'SiApachegroovy', iconLibrary: 'si', level: 'familiar', color: '#4298B8' },
 ];

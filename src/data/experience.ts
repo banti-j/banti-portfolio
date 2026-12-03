@@ -17,6 +17,33 @@ export interface ExperienceItem {
   current: boolean;
 }
 
+export interface HackathonItem {
+  id: string;
+  event: string;
+  year: string;
+  role: string;
+  team: string;
+  organization: string;
+  problemStatement: string;
+  highlights: string[];
+}
+
+export const hackathons: HackathonItem[] = [
+  {
+    id: 'sih-2023',
+    event: 'Smart India Hackathon 2023',
+    year: '2023',
+    role: 'Team Leader',
+    team: 'Team “Hack and Roll”',
+    organization: 'Ministry of MSME',
+    problemStatement: 'PS 1401',
+    highlights: [
+      'Led a 6-member team designing an app to identify crop diseases from photos and suggest expert remedies.',
+      'Proposed multilingual support, disease-alert notifications and in-app chat between farmers and experts.',
+    ],
+  },
+];
+
 // IMPORTANT: Resume contains no software development employment.
 // These are verified manufacturing/quality roles only.
 // Do NOT misrepresent these as IT/software positions.

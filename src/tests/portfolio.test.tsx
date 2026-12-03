@@ -4,7 +4,9 @@ import { MemoryRouter } from 'react-router-dom';
 import { profile } from '../data/profile';
 import { projects } from '../data/projects';
 import { skills } from '../data/skills';
+import { hackathons } from '../data/experience';
 import Skills from '../components/sections/Skills';
+import Experience from '../components/sections/Experience';
 import Projects from '../components/sections/Projects';
 import Contact from '../components/sections/Contact';
 import App from '../App';
@@ -32,7 +34,15 @@ describe('Portfolio Data & Integrity', () => {
   it('has skills across all expected categories', () => {
     expect(skills.some(s => s.category === 'AI & LLM')).toBe(true);
     expect(skills.some(s => s.category === 'Oracle Fusion')).toBe(true);
+    expect(skills.some(s => s.name === 'Application Composer')).toBe(true);
     expect(skills.some(s => s.level === 'learning' && s.name === 'Go')).toBe(true);
+  });
+
+  it('includes Smart India Hackathon 2023 in Experience', () => {
+    expect(hackathons.some(h => h.id === 'sih-2023')).toBe(true);
+    render(<Experience />);
+    expect(screen.getByText('Smart India Hackathon 2023')).toBeInTheDocument();
+    expect(screen.getByText(/Ministry of MSME · PS 1401/i)).toBeInTheDocument();
   });
 });
 
