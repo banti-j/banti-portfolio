@@ -149,14 +149,14 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                     <AlertCircle size={24} style={{ color: '#F59E0B' }} />
                   </div>
                   <h3 className="font-heading font-semibold text-base" style={{ color: 'var(--color-text)' }}>
-                    Public Resume PDF Not Yet Placed
+                    Resume PDF Not Found
                   </h3>
                   <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-                    For privacy protection, the unredacted resume is not published automatically. Place a privacy-reviewed copy at{' '}
+                    Copy your resume PDF to{' '}
                     <code className="px-1.5 py-0.5 rounded text-xs" style={{ background: 'var(--color-bg-secondary)' }}>
                       public/documents/Banti_Joarder_Resume.pdf
                     </code>{' '}
-                    to enable live preview and download.
+                    and rebuild to enable live preview and direct download.
                   </p>
                   <a
                     href={`mailto:${profile.contact.email}?subject=Resume%20Request`}
